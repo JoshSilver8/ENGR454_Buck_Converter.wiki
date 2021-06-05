@@ -28,7 +28,9 @@ The process of modeling the system as well as the topics listed above are covere
 
 ### Background Information
 
-A DC-DC buck converter is a device used to step down voltages from a nominal value such as 12V, down to a desired value, such as 5V. 
+A DC-DC buck converter is a device used to step down voltages from a nominal value such as 12V, down to a desired value, such as 5V. The board we used for our experimentation is shown in Figure 1 below. A buck converter is essentially a DC transformer, stepping down the voltage by controlling the duty cycle of the switches. Further investigation into the model and assumptions is elaborated in the [state space theory and derivation](https://github.com/JoshSilver8/ENGR454_Buck_Converter/wiki/1.-State-Space-Theory-and-Derivation) page. 
 
+![](https://github.com/JoshSilver8/ENGR454_Buck_Converter/blob/main/Pictures/buckconvPCB.png)
 
+*Figure 1. Buck Converter PCB*
 
